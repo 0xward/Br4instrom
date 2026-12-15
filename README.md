@@ -10,6 +10,7 @@
 [![Tools](https://img.shields.io/badge/tools-37%20verified-059669?style=for-the-badge)](#-tool-matrix)
 [![MCP](https://img.shields.io/badge/MCP-Playwright%20%C2%B7%20Interactsh%20%C2%B7%20Caido-2563eb?style=for-the-badge)](#-mcp-stack)
 [![Method](https://img.shields.io/badge/method-evidence--first-f59e0b?style=for-the-badge)](#-core-principles)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg?style=for-the-badge)](LICENSE)
 
 <br/>
 
@@ -264,6 +265,17 @@ tested against live traffic, and kept only when the evidence holds.
 - The human picks the target, reads the report, submits, and replies to triage.
 - Zero findings with evidence-closed vectors is a valid result.
 - No secrets, credentials, or private data in this repo — ever.
+
+
+## 📜 License
+
+Copyright (c) 2026 Aradea Wardana.
+
+This work is licensed under the [Creative Commons Attribution 4.0
+International License (CC BY 4.0)](LICENSE). You may share and adapt it
+for any purpose, even commercially, as long as you give appropriate credit
+to **Aradea Wardana**, provide a link to the license, and indicate if
+changes were made.
 
 <div align="center">
 
