@@ -46,7 +46,7 @@ Stuck is not stopped — deep research, recall old techniques, recombine.
 
 | Step | Do this | Go to |
 |:---:|---|---|
-| 1 | Read the principles and the pipeline | [`docs/00-core-principles.md`](docs/00-core-principles.md) · [`docs/01-perfect-pipeline.md`](docs/01-perfect-pipeline.md) |
+| 1 | Read the principles and the pipeline | [`docs/00-core-principles.md`](docs/00-core-principles.md) · [`docs/01-perfect-pipeline.md`](docs/01-perfect-pipeline.md) · [`docs/pipeline-learnings.md`](docs/pipeline-learnings.md) |
 | 2 | Identify the product type | [`patterns/`](patterns/) — SaaS, e-commerce, AI/MCP, GraphQL, mobile/OAuth, Web3, publishing, fintech, realtime, file/export, auth/SSO, CMS |
 | 3 | Pick a machine | [`machines/`](machines/) — ARTEX, Decepticon, manual fortress, scale system |
 | 4 | Pick tools and techniques | [`tools/tool-matrix.md`](tools/tool-matrix.md) · [`techniques/`](techniques/) |
@@ -109,7 +109,8 @@ A finding must point at **recorded live traffic**, never at a tool summary.
 Details: [`docs/01-perfect-pipeline.md`](docs/01-perfect-pipeline.md) ·
 Scope & target scoring: [`docs/02-scope-and-targets.md`](docs/02-scope-and-targets.md) ·
 Recon anatomy: [`docs/03-recon-anatomy.md`](docs/03-recon-anatomy.md) ·
-Validation & triage: [`docs/04-validation-and-triage.md`](docs/04-validation-and-triage.md)
+Validation & triage: [`docs/04-validation-and-triage.md`](docs/04-validation-and-triage.md) ·
+Pipeline learnings, 20 vulnerability classes: [`docs/pipeline-learnings.md`](docs/pipeline-learnings.md)
 
 ## 🎯 Pattern atlas
 
